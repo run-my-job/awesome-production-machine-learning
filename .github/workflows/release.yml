@@ -12,7 +12,7 @@ on:
 jobs:
   converttopdf:
     name: build-release-pdf
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - id: today
         run: echo "name=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
